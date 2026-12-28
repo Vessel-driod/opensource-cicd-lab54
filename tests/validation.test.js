@@ -20,3 +20,11 @@ test("password must contain at least 8 characters", () => {
   assert.strictEqual(validatePassword("password123"), true);
   assert.strictEqual(validatePassword("12345"), false);
 });
+
+test("username must not contain only spaces", () => {
+  assert.strictEqual(validateUsername("   "), false);
+});
+
+test("password must not be empty", () => {
+  assert.strictEqual(validatePassword(""), false);
+});
